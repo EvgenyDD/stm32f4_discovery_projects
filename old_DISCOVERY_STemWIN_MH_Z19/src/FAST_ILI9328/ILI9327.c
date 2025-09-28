@@ -729,6 +729,7 @@ void ILI9327_Char(char c, int x, int y)
 {
     char colorH;
     uint16_t temp;
+    if(c >= cfont.offset + cfont.numchars) return;
 
     if(!_transparent)
     {
