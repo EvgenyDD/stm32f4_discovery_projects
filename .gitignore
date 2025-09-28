@@ -3,4 +3,5 @@
 */Project Outputs*
 */__Previews/*
 */build/*
-logs/
+*/logs/*
+*/.vscode/*
